@@ -11,14 +11,15 @@ export default function About() {
       <div className="about-grid">
         <div className="about-text">
           <p>
-            I'm Danish. I have a bachelor's in computer science, and since 2015 I have
-            worked as a designer for clients around the world, most of whom I never met in
-            person. In 2022 I moved to Finland for my master's degree, and I live in Espoo.
+            I'm Danish, a full stack developer in Espoo. I build web applications from start
+            to finish: the interface, the APIs, the data, the tests and the deployment. I work
+            mainly with JavaScript and TypeScript, and I pick up new frameworks quickly when a
+            project needs them.
           </p>
           <p>
-            Design taught me to start from the client's problem, not from the tool. I build
-            the same way now: find one real problem, solve it in the simplest code I can
-            explain, test it, ship it.
+            I start from the user's problem, not the tool: find one real problem, solve it
+            in the simplest code I can explain, test it, ship it. Before I wrote code I worked
+            as a designer, which helps me make complex tools clear.
           </p>
 
           <dl className="skills">
