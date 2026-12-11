@@ -11,7 +11,7 @@ export default function Work() {
         Selected work showing full stack development, API integration, data handling, tested logic and clear technical decisions.
       </p>
 
-      {[...projects].sort((a, b) => ["storeops", "releaseguard", "commute", "product-data", "plant-room", "silhouette"].indexOf(a.id) - ["storeops", "releaseguard", "commute", "product-data", "plant-room", "silhouette"].indexOf(b.id)).map((project, i) => (
+      {[...projects].sort((a, b) => ["storeops", "releaseguard", "commute", "silhouette"].indexOf(a.id) - ["storeops", "releaseguard", "commute", "silhouette"].indexOf(b.id)).map((project, i) => (
         <ProjectSheet key={project.id} project={project} index={i} total={projects.length} />
       ))}
 
