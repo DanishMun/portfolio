@@ -6,11 +6,10 @@ export default function Services() {
   return (
     <section className="section section-small" id="services">
       <h2 className="section-title">
-        <span className="mono">05</span> What I can build
+        <span className="mono">06</span> What I bring to a team
       </h2>
       <p className="section-lead">
-        What I can do from day one in a development team, in Espoo, Helsinki or
-        anywhere in Finland.
+        The combination I can contribute from day one: engineering, commerce knowledge and design judgement.
       </p>
 
       <ol className="services">

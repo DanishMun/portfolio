@@ -1,4 +1,4 @@
-import { person, intro } from "../lib/content";
+import { person, intro, proofPoints } from "../lib/content";
 import RegMark from "./RegMark";
 
 // The name is set like a logo on a design sheet:
@@ -40,6 +40,8 @@ export default function Hero() {
           <li><a href={person.linkedin}>LinkedIn ↗</a></li>
           <li><a href={person.resume}>Résumé PDF ↓</a></li>
         </ul>
+
+        <ul className="proof-points">{proofPoints.map((point) => <li key={point}>{point}</li>)}</ul>
 
         <p className="status"><span className="dot" /> {person.status}</p>
       </div>

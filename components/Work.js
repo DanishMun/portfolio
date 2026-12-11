@@ -8,11 +8,10 @@ export default function Work() {
         <span className="mono">02</span> Work
       </h2>
       <p className="section-lead">
-        Real projects, each built for a real business problem. Every one is live,
-        tested and written in clean, readable code.
+        Selected work showing full stack development, API integration, data handling, tested logic and clear technical decisions.
       </p>
 
-      {projects.map((project, i) => (
+      {[...projects].sort((a, b) => ["storeops", "releaseguard", "commute", "product-data", "plant-room", "silhouette", "pallet"].indexOf(a.id) - ["storeops", "releaseguard", "commute", "product-data", "plant-room", "silhouette", "pallet"].indexOf(b.id)).map((project, i) => (
         <ProjectSheet key={project.id} project={project} index={i} total={projects.length} />
       ))}
 

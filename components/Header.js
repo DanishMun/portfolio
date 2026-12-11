@@ -20,7 +20,7 @@ export default function Header() {
       </a>
       <nav>
         <a href="#work">Work</a>
-        <a href="#design" className="hide-sm">Design</a>
+        <a href="#experience" className="hide-sm">Experience</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
         <a href={person.resume} className="resume">Résumé (PDF)</a>

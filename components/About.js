@@ -5,16 +5,13 @@ export default function About() {
   return (
     <section className="section" id="about">
       <h2 className="section-title">
-        <span className="mono">04</span> About
+        <span className="mono">05</span> About
       </h2>
 
       <div className="about-grid">
         <div className="about-text">
           <p>
-            I'm Danish, a full stack developer in Espoo. I build web applications from start
-            to finish: the interface, the APIs, the data, the tests and the deployment. I work
-            mainly with JavaScript and TypeScript, and I pick up new frameworks quickly when a
-            project needs them.
+            I'm Danish, a full stack developer based in Espoo and open to relocation or remote work. I build web applications from interface and APIs to data, tests and deployment, mainly with React, Next.js, TypeScript and Node.js.
           </p>
           <p>
             I start from the user's problem, not the tool: find one real problem, solve it

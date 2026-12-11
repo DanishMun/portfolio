@@ -5,7 +5,7 @@ export default function Design() {
   return (
     <section className="section" id="design">
       <h2 className="section-title">
-        <span className="mono">03</span> Design
+        <span className="mono">04</span> Design
       </h2>
       <p className="section-lead">
         Before I wrote code, I designed for small businesses around the world:

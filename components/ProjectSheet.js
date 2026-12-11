@@ -50,10 +50,12 @@ export default function ProjectSheet({ project, index, total }) {
             )}
           </dl>
 
-          <p className="links">
-            <a href={project.live}>Open it live ↗</a>
-            {project.code && <a href={project.code}>Read the code ↗</a>}
-          </p>
+          {(project.live || project.code) && (
+            <p className="links">
+              {project.live && <a href={project.live}>Open it live ↗</a>}
+              {project.code && <a href={project.code}>Read the code ↗</a>}
+            </p>
+          )}
           {project.note && <p className="mono note-small">{project.note}</p>}
         </div>
       </div>

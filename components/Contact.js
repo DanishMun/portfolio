@@ -5,10 +5,10 @@ export default function Contact() {
   return (
     <section className="section contact" id="contact">
       <h2 className="section-title">
-        <span className="mono">06</span> Contact
+        <span className="mono">07</span> Contact
       </h2>
       <p className="section-lead">
-        Hiring for a developer role? Write to me. I reply quickly.
+        Hiring for a full stack developer role? I am available from January 2027 and open to relocation or remote work.
       </p>
       <a className="big-mail" href={`mailto:${person.email}`}>{person.email}</a>
       <p className="mono small">
